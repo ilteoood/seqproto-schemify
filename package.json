@@ -32,6 +32,6 @@
     "seqproto": "^0.2.3",
     "tsup": "^8.5.1",
     "typescript": "^5.9.3",
-    "vitest": "^4.0.16"
+    "vitest": "^4.1.0"
   }
 }
