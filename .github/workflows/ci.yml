@@ -13,7 +13,7 @@ jobs:
         uses: actions/setup-node@v4.0.0
         with:
           node-version: ${{ matrix.node-version }}
-      - uses: pnpm/action-setup@v2
+      - uses: pnpm/action-setup@v6
         with:
           version: latest
       - run: pnpm install --frozen-lockfile
