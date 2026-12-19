@@ -31,7 +31,7 @@
     "@types/json-schema": "^7.0.15",
     "seqproto": "^0.2.3",
     "tsup": "^8.5.1",
-    "typescript": "^5.9.3",
+    "typescript": "^7.0.2",
     "vitest": "^4.0.16"
   }
 }
